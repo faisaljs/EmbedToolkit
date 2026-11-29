@@ -1,6 +1,6 @@
 # EmbedToolkit
 
-A Vencord userplugin for working with message embeds.
+A Vencord userplugin for working with Discord message embeds.
 
 ## Features
 
@@ -9,6 +9,22 @@ A Vencord userplugin for working with message embeds.
 - Supports multiple embeds in one message, with a separate action for each embed.
 - Converts common Discord embed properties into webhook-compatible embed data.
 - For video embeds, uses the video thumbnail as the large image.
+
+## Screenshots
+
+### Message context-menu actions
+
+| Copy embed JSON | Send embed to webhook |
+|---|---|
+| ![Copy embed JSON](assets/context-menu-copy.png) | ![Send embed to webhook](assets/context-menu-webhook.png) |
+
+### Embed preview and copied JSON
+
+![Example embed preview](assets/embed-preview.png)
+
+![Example copied embed JSON](assets/copied-embed-json.png)
+
+*Screenshots are sanitized to obscure unrelated Discord account details.*
 
 ## Configuration
 
@@ -21,7 +37,10 @@ Treat the webhook URL as a secret. Do not commit it, paste it into source files,
 - `embedToolkit/index.tsx` — plugin settings, embed conversion, and message context-menu actions.
 - `embedToolkit/native.ts` — validates the Discord webhook URL and sends the embed payload.
 
+## Author
+
+Maintained by [@faisaljs](https://github.com/faisaljs).
+
 ## Development status
 
-This is the current userplugin source snapshot. It is not yet an officially accepted built-in Vencord plugin.
-
+This is an independently maintained Vencord userplugin source snapshot, not an officially accepted built-in Vencord plugin.
